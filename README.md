@@ -1,0 +1,9 @@
+# BuddhaWorld · 一花一世界
+
+[打开个人主页](https://buddhaworld.github.io/)　·　[佛经世界](https://buddhaworld.github.io/buddha-world/)　·　[经文阅读](https://buddhaworld.github.io/sutra-reader/)
+
+移动鼠标，星光会随指针聚散。点击或轻触湖面可以泛起涟漪。首屏右下角可暂停动效，页面会记住这个选择，也会读取系统的「减少动态效果」偏好。
+
+网页由 HTML、CSS、JavaScript 和本地静态资源组成。直接打开 `index.html` 即可预览。修改后将主分支的根目录发布到 GitHub Pages 即可。
+
+书法标题使用 [马善政体](https://github.com/googlefonts/mashanzheng)的字形子集，采用 SIL Open Font License 1.1 授权，随附 OFL.txt。插画为本项目生成的原创素材。

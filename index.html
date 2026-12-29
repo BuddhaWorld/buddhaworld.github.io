@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030f22">
+<title>BuddhaWorld · 一花一世界</title>
+<meta name="description" content="BuddhaWorld 的个人主页。游览三维佛经世界，阅读简体逐字注音的《地藏菩萨本愿经》。">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="ink.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body id="home">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="lotus" viewBox="0 0 48 48"><g stroke-width="1.6">
+    <path d="M24 36Q10 35 4 19Q20 20 24 36Q28 20 44 19Q38 35 24 36Z"/>
+    <path d="M24 35Q11 23 24 7Q37 23 24 35Z"/>
+    <path d="M10 20l-1-7 9 5m12 0 9-5-1 7M9 36q15 8 30 0"/>
+    <path d="M17 37q-7 0-13-4m27 4q7 0 13-4"/></g><circle fill="currentColor" stroke="none" cx="24" cy="22" r="2"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.21c-3.22.7-3.9-1.38-3.9-1.38-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.57-.29-5.27-1.28-5.27-5.71 0-1.26.45-2.3 1.19-3.11-.12-.29-.51-1.47.11-3.07 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.08c.98 0 1.97.13 2.9.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.6.23 2.78.11 3.07.74.81 1.19 1.85 1.19 3.11 0 4.45-2.7 5.41-5.28 5.7.42.36.79 1.06.79 2.14v3.23c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M2 4.8Q7 3 12 6q5-3 10-1.2v14Q17 17 12 20q-5-3-10-1.2zM12 6v14M5.5 9q1.8-.45 3.4.5m6.2 0q1.6-.95 3.4-.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6 6h12v12"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m16.7 7.3-3 6.4-6.4 3 3-6.4z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12" stroke-width="2.6"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 0c.9 8.8 3.2 11.2 12 12-8.8.9-11.1 3.2-12 12C11 15.1 8.8 13 0 12 9 11 11.1 8.8 12 0Z" stroke="none" fill="currentColor"/></symbol>
+</svg>
+<header><div class="frame">
+  <a class="identity" href="#home" aria-label="BuddhaWorld 首页"><svg class="flower"><use href="#lotus"/></svg>BuddhaWorld</a>
+  <nav aria-label="主导航"><a href="#home" class="selected">首页</a><a href="#projects">项目</a><a href="#about">关于我</a></nav>
+  <a href="https://github.com/BuddhaWorld" target="_blank" rel="noopener noreferrer" class="git"><svg><use href="#github"/></svg><span>GitHub</span><svg class="jump"><use href="#external"/></svg></a>
+</div></header>
+<main>
+<section class="hero" aria-label="BuddhaWorld 个人主页">
+  <div class="painting"><img class="scene" src="lotus.jpg" fetchpriority="high" alt="山雾与星空下，一朵白莲浮在湖面上"><canvas aria-hidden="true"></canvas></div>
+  <div class="frame introduction">
+    <div class="kicker"><i></i>你好，我是 <em>BuddhaWorld</em></div>
+    <h1>一花一世界<span class="seal" aria-hidden="true">一念</span></h1>
+    <p>我用代码描绘经中的山海，也为经文逐字注音。</p>
+    <div class="actions"><a class="main" href="https://buddhaworld.github.io/buddha-world/" data-world><svg><use href="#compass"/></svg>游览佛经世界<svg class="arrow"><use href="#arrow"/></svg></a>
+    <a class="secondary" href="https://buddhaworld.github.io/sutra-reader/" data-reader><svg><use href="#book"/></svg>阅读地藏经</a></div>
+  </div>
+  <button id="motion" aria-label="暂停动效" title="暂停动效"><svg><use href="#pause"/></svg></button>
+</section>
+<section class="frame projects" id="projects" aria-labelledby="works">
+  <div class="sectiontitle"><svg aria-hidden="true"><use href="#star"/></svg><h2 id="works">我的项目</h2><span></span></div>
+  <div class="pair">
+    <article class="project world">
+      <img src="sumeru.jpg" alt="须弥山画卷" loading="eager">
+      <div class="content">
+        <svg class="motif sphere" aria-hidden="true" viewBox="0 0 44 44"><circle cx="22" cy="22" r="15"/><ellipse cx="22" cy="22" rx="7" ry="15"/><path d="M7 22h30M10 14q12 6 24 0M10 30q12-6 24 0"/><ellipse class="orbit" cx="22" cy="22" rx="22" ry="7.5" transform="rotate(-31 22 22)"/></svg>
+        <h3><a href="https://buddhaworld.github.io/buddha-world/" data-world>佛经世界</a></h3>
+        <p>游历须弥山海，入席忉利法会。<br>在三维场景中逐句听经。</p>
+        <div class="open">进入世界<svg><use href="#arrow"/></svg></div>
+      </div>
+      <a class="source" href="https://github.com/BuddhaWorld/buddha-world" aria-label="佛经世界源码" title="查看项目源码" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg></a>
+    </article>
+    <article class="project sutra">
+      <img src="books.jpg" alt="灯下摆着莲纹线装经书" loading="eager">
+      <div class="content">
+        <svg class="motif pages" aria-hidden="true" viewBox="0 0 44 44"><path d="M4 11Q12 9 22 17Q32 9 40 11V34Q32 32 22 38Q12 32 4 34ZM22 17v21M9 16q5 .4 9 4m-9 2q5 .4 9 4m-9 2q5 .4 9 4M35 16q-5 .4-9 4m9 2q-5 .4-9 4m9 2q-5 .4-9 4"/><path class="gleam" d="M22 2q0 6 5 6-5 0-5 6 0-6-5-6 5 0 5-6Z"/></svg>
+        <h3><a href="https://buddhaworld.github.io/sutra-reader/" data-reader>地藏菩萨本愿经</a></h3>
+        <p>简体注音本，收录上下卷十三品。<br>可调字号与纸色，随时续读。</p>
+        <div class="open">开始阅读<svg><use href="#arrow"/></svg></div>
+      </div>
+      <a class="source" href="https://github.com/BuddhaWorld/sutra-reader" aria-label="经文阅读项目源码" title="查看项目源码" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg></a>
+    </article>
+  </div>
+</section>
+<section class="frame about" id="about">
+  <div class="sectiontitle"><svg><use href="#star"/></svg><h2>关于我</h2><span></span></div>
+  <div><p>我是 BuddhaWorld。我想把读经时想象的场景做成可以走进去的世界，也想让初次读经的人，遇到生字时不必停下来查字典。</p><p>这两个项目都从《地藏菩萨本愿经》开始。如果你发现读音或排版有误，欢迎在 <a href="https://github.com/BuddhaWorld/sutra-reader/issues" rel="noopener noreferrer" target="_blank">GitHub 上告诉我 <svg><use href="#external"/></svg></a>。</p></div>
+</section>
+</main>
+<footer class="frame"><span><svg><use href="#lotus"/></svg>BuddhaWorld</span><a href="#home">回到顶部 <svg><use href="#arrow"/></svg></a></footer>
+<script src="site.js"></script>
+</body></html>
