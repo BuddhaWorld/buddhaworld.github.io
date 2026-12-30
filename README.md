@@ -1,6 +1,8 @@
 # BuddhaWorld · 一花一世界
 
-[打开个人主页](https://buddhaworld.github.io/)　·　[佛经世界](https://buddhaworld.github.io/buddha-world/)　·　[经文阅读](https://buddhaworld.github.io/sutra-reader/)
+> 愿一切众生如亲临法会，智慧增长，业障消除，终究成佛。
+
+[打开团队主页](https://buddhaworld.github.io/)　·　[佛经世界](https://buddhaworld.github.io/buddha-world/)　·　[经文阅读](https://buddhaworld.github.io/sutra-reader/)
 
 移动鼠标，星光会随指针聚散。点击或轻触湖面可以泛起涟漪。首屏右下角可暂停动效，页面会记住这个选择，也会读取系统的「减少动态效果」偏好。
 
