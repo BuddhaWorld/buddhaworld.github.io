@@ -13,3 +13,5 @@
 首页提供「进入 3D 世界」和「读经选本」两个入口。书库支持按经名、品名、译者和拼音检索，也能按部类浏览、收藏和续读。书目、正文版本与授权说明见 [sutra-reader](https://github.com/BuddhaWorld/sutra-reader)。
 
 线上使用同一域名下的 /sutra-reader/ 路径。离线预览时，保持 homepage 与 sutra-reader 两个目录并列，在浏览器打开 homepage/index.html。
+
+首页与书库提供[累计点击榜](https://buddhaworld.github.io/sutra-reader/library.html?sort=clicks)，排序偏好保存在当前浏览器。在线人数统计所有已打开的经文页面，同一浏览器多页合计一位，后台标签也计入。详见[共读统计及说明](https://buddhaworld-reading.ziyanggong6.chatgpt.site/)。
